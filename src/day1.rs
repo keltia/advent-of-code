@@ -16,7 +16,6 @@ fn solve_part1(input: &str) -> Result<usize> {
         });
     let mut keys = all.keys().collect::<Vec<_>>();
     keys.sort_by_key(|&k| all[k]);
-    dbg!(&keys.reverse());
     let fin = keys[0] * keys[1] * keys[2];
     Ok(fin)
 }
