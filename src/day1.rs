@@ -1,5 +1,5 @@
 use std::collections::HashMap;
-use aoc_runner_derive::{aoc, aoc_generator};
+use aoc_runner_derive::aoc;
 use eyre::Result;
 
 // -----
