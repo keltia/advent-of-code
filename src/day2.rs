@@ -44,16 +44,8 @@ impl Pattern {
         }
     }
 
-    fn step(&mut self, ch: char) -> usize {
-        let old = self.pos(ch);
-        let dist = self.distance(self.pat[old], ch);
-        self.pos = (old + dist) % 6;
-        dist
-    }
-
     fn run(&mut self, program: &str) -> usize {
         let res = program.chars().fold(0, |acc, c| {
-            //let dist = self.step(c);
             let old = self.pos;
             let dist = self.distance(self.pat[old], c);
             self.pos = (old + dist) % 6;
